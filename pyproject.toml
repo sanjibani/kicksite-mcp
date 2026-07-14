@@ -1,14 +1,31 @@
 [project]
 name = "kicksite_mcp"
 dynamic = ["version"]
-description = "MCP server for the Kicksite API"
+description = "MCP server for the Kicksite martial-arts-school management API"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [
     { name = "Sanjibani Choudhury", email = "schoudhury1991@gmail.com" },
 ]
-keywords = ["mcp", "model-context-protocol", "kicksite_mcp"]
+keywords = [
+    "mcp",
+    "model-context-protocol",
+    "kicksite",
+    "kicksite_mcp",
+    "martial-arts",
+    "dojo",
+    "school-management",
+    "vertical-saas",
+    "api-integration",
+    "ai-agent",
+    "llm-tools",
+    "anthropic",
+    "claude",
+    "python",
+    "asyncio",
+    "mcp-server",
+]
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
@@ -32,9 +49,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/sanjibani/kicksite_mcp"
-Issues = "https://github.com/sanjibani/kicksite_mcp/issues"
-Changelog = "https://github.com/sanjibani/kicksite_mcp/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/sanjibani/kicksite-mcp"
+Issues = "https://github.com/sanjibani/kicksite-mcp/issues"
+Changelog = "https://github.com/sanjibani/kicksite-mcp/blob/main/CHANGELOG.md"
 "Other MCPs" = "https://github.com/sanjibani?q=-mcp"
 "Custom MCP engagements" = "https://sanjibani.github.io/mcp-services/"
 
